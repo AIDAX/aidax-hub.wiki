@@ -1,12 +1,11 @@
 [![AIDAX logo](https://raw.githubusercontent.com/astfarias/aidax/master/files/img/logo/logo1-less.png)](http://aidaxbi.com/)
 
-* [Home](https://github.com/AIDAX/aidax/wiki)  
-* [Articles](medium.com/aidax)
+* [Home](https://github.com/AIDAX/aidax-hub/wiki)  
+* [Articles](https://medium.com/aidax)
 * [About AIDAX](https://github.com/AIDAX/aidax/wiki/About-AIDAX)
 * [Project](https://github.com/AIDAX/aidax/wiki/Project)
-* [Team](https://github.com/AIDAX/aidax/wiki/Team)
-* [Setup Guide](https://github.com/AIDAX/aidax/wiki/Setup-Guide)
-* [API Documentation](http://doc.aidax.com.br/)  
-* [Help](https://github.com/AIDAX/aidax/wiki/Help)
+* [API Reference](http://doc.aidax.com.br/)
   + [AIDAX contact](http://www.aidaxbi.com/)  
   + [AIDAX on StackOverflow](http://stackoverflow.com/questions/tagged/aidax)  
+
+
