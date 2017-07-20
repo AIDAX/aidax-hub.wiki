@@ -280,9 +280,9 @@ AIDAX provê quatro (4) tipos de captura:
 - Objetivo *(Goal)*  
 - Transação *(Transaction)*  
 
-> Para entender cada tipo de captura, quando usar e conferir exemplos, clique [AQUI][a1] ou acesse: https://github.com/AIDAX/aidax-hub/wiki/Tutorials  
+> Para entender cada tipo de captura, quando usar e conferir exemplos, clique [AQUI][a1] ou acesse: https://github.com/AIDAX/aidax-hub-hub/wiki/Tutorials  
 
-[a1]: https://github.com/AIDAX/aidax-hub/wiki/Tutorials
+[a1]: https://github.com/AIDAX/aidax-hub-hub/wiki/Tutorials
 
 ----------
 

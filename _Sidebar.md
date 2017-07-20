@@ -1,7 +1,7 @@
 [![AIDAX logo](https://raw.githubusercontent.com/astfarias/aidax/master/files/img/logo/logo1-less.png)](http://aidaxbi.com/)
 
 * [Home](https://github.com/AIDAX/aidax/wiki)  
-* [Tutorials](medium.com/aidax)
+* [Articles](medium.com/aidax)
 * [About AIDAX](https://github.com/AIDAX/aidax/wiki/About-AIDAX)
 * [Project](https://github.com/AIDAX/aidax/wiki/Project)
 * [Team](https://github.com/AIDAX/aidax/wiki/Team)
