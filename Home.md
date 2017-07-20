@@ -9,9 +9,9 @@ If this is your first time hearing about AIDAX, we recommend starting with the [
 ----------
 ## **Quick Navigation**
 
-|  [**About AIDAX**](https://github.com/AIDAX/aidax-hub/wiki/About-AIDAX)  |  [**Project**](https://github.com/AIDAX/aidax-hub/wiki/Project)  |  [**Articles**](medium.com/aidax)  | [**Documentation**](http://doc.aidax.com.br/)  | [**Tutorials**](https://github.com/AIDAX/aidax-hub/wiki/Tutorials) |
+|  [**About AIDAX**](https://github.com/AIDAX/aidax-hub/wiki/About-AIDAX)  |  [**Project**](https://github.com/AIDAX/aidax-hub/wiki/Project)  |  [**Articles**](medium.com/aidax)  | [**Documentation**](http://doc.aidax.com.br/)  | [**Tutorials**](<medium.com/aidax>) |
 | :-: | :-: | :-: | :-: | :-: |
-|  [![About AIDAX](<https://raw.githubusercontent.com/AIDAX/aidax-hub/master/files/img/wiki-icons-by-flaticons.cm/about.png>)](https://github.com/AIDAX/aidax-hub/wiki/About-AIDAX)  |  [![Team](<https://raw.githubusercontent.com/AIDAX/aidax-hub/master/files/img/wiki-icons-by-flaticons.cm/team.png>)](https://github.com/AIDAX/aidax-hub/wiki/Project)    |  [![Blog](<https://raw.githubusercontent.com/AIDAX/aidax-hub/master/files/img/wiki-icons-by-flaticons.cm/setup.png>)](http://www.aidaxbi.com/)        |  [![Documentation](<https://raw.githubusercontent.com/AIDAX/aidax-hub/master/files/img/wiki-icons-by-flaticons.cm/doc.png>)](https://github.com/AIDAX/aidax-hub-hub/wiki/Tutorials)   |  [![Tutorials](<https://raw.githubusercontent.com/AIDAX/aidax-hub/master/files/img/wiki-icons-by-flaticons.cm/tutorials.png>)](https://github.com/AIDAX/aidax-hub-hub/wiki/Tutorials)| 
+|  [![About AIDAX](<https://raw.githubusercontent.com/AIDAX/aidax-hub/master/files/img/wiki-icons-by-flaticons.cm/about.png>)](https://github.com/AIDAX/aidax-hub/wiki/About-AIDAX)  |  [![Team](<https://raw.githubusercontent.com/AIDAX/aidax-hub/master/files/img/wiki-icons-by-flaticons.cm/team.png>)](https://github.com/AIDAX/aidax-hub/wiki/Project)    |  [![Blog](<https://raw.githubusercontent.com/AIDAX/aidax-hub/master/files/img/wiki-icons-by-flaticons.cm/setup.png>)](http://www.aidaxbi.com/)        |  [![Documentation](<medium.com/aidax>)](https://github.com/AIDAX/aidax-hub-hub/wiki/Tutorials)   |  [![Tutorials](<https://raw.githubusercontent.com/AIDAX/aidax-hub/master/files/img/wiki-icons-by-flaticons.cm/tutorials.png>)](medium.com/aidax)| 
 | Introduction - Why we built it and what it does | Project, our community and contacts | A step-by-step guide to running AIDAX |  Detailed documentation on AIDAX |  How-To make cool things with AIDAX | 
 
 <!-- Icons Designed by Freepik from www.flaticon.com -->
@@ -23,7 +23,7 @@ If this is your first time hearing about AIDAX, we recommend starting with the [
  
 See [About AIDAX](https://github.com/AIDAX/aidax-hub/wiki/About-AIDAX).
 
-### #How can I submit an Issue?  
+#### How can I submit an Issue?  
 
 See [Issue session](https://github.com/AIDAX/aidax-hub/issues).
 
