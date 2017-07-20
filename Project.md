@@ -1,4 +1,4 @@
-[![AIDAX logo](https://raw.githubusercontent.com/astfarias/aidax/master/files/img/logo/logo2-less.png)](http://www.aidaxbi.com/)  
+[![AIDAX logo](https://raw.githubusercontent.com/AIDAX/aidax-hub/master/files/img/logo/logo2-less.png)](http://www.aidaxbi.com/)  
 # The AIDAX API
 
 >AIDAX is an API web product designed for get personal actionable analytics and metrics about users of any other product it has possibility of insert JavaScript in your source code.

@@ -1,4 +1,4 @@
-[![AIDAX logo](https://raw.githubusercontent.com/astfarias/aidax/master/files/img/logo/logo2-less.png)](http://aidaxbi.com/)  
+[![AIDAX logo](https://raw.githubusercontent.com/AIDAX/aidax-hub/master/files/img/logo/logo2-less.png)](http://aidaxbi.com/)  
 #AIDAX - Identificadores
 
 CEO - @gustavopalencia
@@ -300,19 +300,19 @@ Em caso de dúvidas ou para tomar um café conosco, entre em contato por uma das
 Para falar especificamente sobre Integração e Instalação, envie email para:  
 
 > - **Desenvolvedor de Integração**  
-> [![email](https://raw.githubusercontent.com/astfarias/aidax/master/files/img/wiki-icons-by-flaticons.cm/email.png)](mailto:alexfarias@aidax.com.br)  [Alex Farias [AIDAX Integration Developer] - alexfarias@aidax.com.br](mailto:alexfarias@aidax.com.br)  
+> [![email](https://raw.githubusercontent.com/AIDAX/aidax-hub/master/files/img/wiki-icons-by-flaticons.cm/email.png)](mailto:alexfarias@aidax.com.br)  [Alex Farias [AIDAX Integration Developer] - alexfarias@aidax.com.br](mailto:alexfarias@aidax.com.br)  
 
 > - **CTO**  
-> [![email](https://raw.githubusercontent.com/astfarias/aidax/master/files/img/wiki-icons-by-flaticons.cm/email.png)](mailto:alissonagiani@aidax.com.br)  [Alisson Agiani [AIDAX CTO] - 	alissonagiani@aidax.com.br](mailto:alissonagiani@aidax.com.br)
+> [![email](https://raw.githubusercontent.com/AIDAX/aidax-hub/master/files/img/wiki-icons-by-flaticons.cm/email.png)](mailto:alissonagiani@aidax.com.br)  [Alisson Agiani [AIDAX CTO] - 	alissonagiani@aidax.com.br](mailto:alissonagiani@aidax.com.br)
 
 > - **Gerente de Projeto**  
-> [![email](https://raw.githubusercontent.com/astfarias/aidax/master/files/img/wiki-icons-by-flaticons.cm/email.png)](mailto:gustavomiranda@aidax.com.br)  [Gustavo Miranda [AIDAX Project Manager] - 	gustavomiranda@aidax.com.br](mailto:gustavomiranda@aidax.com.br)
+> [![email](https://raw.githubusercontent.com/AIDAX/aidax-hub/master/files/img/wiki-icons-by-flaticons.cm/email.png)](mailto:gustavomiranda@aidax.com.br)  [Gustavo Miranda [AIDAX Project Manager] - 	gustavomiranda@aidax.com.br](mailto:gustavomiranda@aidax.com.br)
 
 > - **Equipe AIDAX**    
->  [![email](https://raw.githubusercontent.com/astfarias/aidax/master/files/img/wiki-icons-by-flaticons.cm/email.png)](mailto:contact@aidax.com.br) [AIDAX - contact@aidax.com.br ](mailto:contact@aidax.com.br)    
+>  [![email](https://raw.githubusercontent.com/AIDAX/aidax-hub/master/files/img/wiki-icons-by-flaticons.cm/email.png)](mailto:contact@aidax.com.br) [AIDAX - contact@aidax.com.br ](mailto:contact@aidax.com.br)    
 
 Para outros assuntos e dúvidas, acesse:    
 
->| [![WebSite](https://raw.githubusercontent.com/astfarias/aidax/master/files/img/wiki-icons-by-flaticons.cm/www.png)](http://aidaxbi.com/) | [![Facebook](https://raw.githubusercontent.com/astfarias/aidax/master/files/img/wiki-icons-by-flaticons.cm/facebook.png)](https://www.facebook.com/aidax.metrics/)| [![Github](https://raw.githubusercontent.com/astfarias/aidax/master/files/img/wiki-icons-by-flaticons.cm/github.png)](https://github.com/AIDAX)| [![Phone](https://raw.githubusercontent.com/astfarias/aidax/master/files/img/wiki-icons-by-flaticons.cm/phone.png)](<tel:+551123788232>)|
+>| [![WebSite](https://raw.githubusercontent.com/AIDAX/aidax-hub/master/files/img/wiki-icons-by-flaticons.cm/www.png)](http://aidaxbi.com/) | [![Facebook](https://raw.githubusercontent.com/AIDAX/aidax-hub/master/files/img/wiki-icons-by-flaticons.cm/facebook.png)](https://www.facebook.com/aidax.metrics/)| [![Github](https://raw.githubusercontent.com/AIDAX/aidax-hub/master/files/img/wiki-icons-by-flaticons.cm/github.png)](https://github.com/AIDAX)| [![Phone](https://raw.githubusercontent.com/AIDAX/aidax-hub/master/files/img/wiki-icons-by-flaticons.cm/phone.png)](<tel:+551123788232>)|
 | :-: | :-: | :-: | :-: | 
 | [aidaxbi.com/](http://aidaxbi.com/) |  [@aidax.metrics](https://www.facebook.com/aidax.metrics/)|  [github.com/AIDAX](https://github.com/AIDAX)|  [+55(11)23788232](+551123788232)|

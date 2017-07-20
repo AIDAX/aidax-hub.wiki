@@ -1,4 +1,4 @@
-![AIDAX logo](https://raw.githubusercontent.com/astfarias/aidax/master/files/img/logo/logo2-less.png)  
+![AIDAX logo](https://raw.githubusercontent.com/AIDAX/aidax-hub/master/files/img/logo/logo2-less.png)  
 #Welcome to the AIDAX wiki!
 
 > **AIDAX** is a developer-friendly platform that helps you **understand**, **convert** and **retain** users using Big Data and Web Analytics.
